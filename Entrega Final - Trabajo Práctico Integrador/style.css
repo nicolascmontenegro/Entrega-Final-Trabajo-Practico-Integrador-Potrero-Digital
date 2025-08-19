@@ -1,0 +1,119 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #111827;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #1e3a8a;
+    color: white;
+}
+
+header .logo img {
+    height: 50px;         /* Ajusta la altura del logo */
+    object-fit: contain;  /* Mantiene proporción de la imagen */
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+header nav ul li {
+    cursor: pointer;
+}
+
+/* Banner */
+.banner {
+    background-image: url('/img/luis-lopes-mGFflvKuekQ-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+}
+
+.banner-content button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #3b82f6;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    margin-top: 20px;
+}
+
+.banner-content button:hover {
+    background-color: #2563eb;
+}
+
+/* Categorías */
+.categorias {
+    padding: 20px;
+}
+
+.categorias .botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.categorias button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #3b82f6;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.categorias button:hover {
+    background-color: #2563eb;
+}
+
+/* Libros recomendados */
+.libros {
+    padding: 20px;
+}
+
+.tarjeta-libro {
+    display: flex;
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 10px;
+    gap: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.tarjeta-libro .imagen {
+    width: 100px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #1e3a8a;
+    text-align: center;
+    padding: 15px 0;
+    color: white;
+    margin-top: 20px;
+}
